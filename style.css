@@ -1,0 +1,39 @@
+body {
+  background: pink;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  overflow: hidden; /* para que los corazones no generen scroll */
+}
+
+h1 {
+  color: red;
+  margin-top: 50px;
+}
+
+button {
+  background: white;
+  border: 2px solid red;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Animación de corazones flotando */
+.heart {
+  position: fixed;
+  bottom: 0;
+  font-size: 24px;
+  color: red;
+  animation: flotar 5s linear forwards;
+}
+
+@keyframes flotar {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-600px) scale(1.5);
+    opacity: 0;
+  }
+}
