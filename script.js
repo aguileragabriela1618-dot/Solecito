@@ -23,7 +23,7 @@ const frases = [
    "Y que esté alimentandose para que esté más fuerte cada día 💪🏻",
   "Que le siga haciendo que su mamita se sienta orgullosa de usted, mi guerrera 🥷🏻",
   "También estoy orgullosa de ti 🥰",
-  "Feliz noche"
+  "Feliz día"
  
 ];
 
@@ -63,3 +63,4 @@ function crearCorazon() {
 
 // Generar corazones cada cierto tiempo
 setInterval(crearCorazon, 800);
+
